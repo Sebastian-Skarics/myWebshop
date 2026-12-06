@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legends of Gisporbus - Offizieller Webshop | Sebastian Skarics - Skarics Games</title>
+  <meta name="description" content="Kaufe Legends of Gisporbus. Videospiel von Sebastian Skarics - Skarics Games">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/img/logo.svg" alt="" width="40" height="40" aria-hidden="true">
+        <span>Legends of Gisporbus</span>
+      </a>
+
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a href="./index.html" aria-current="page">Shop</a></li>
+          <li><a href="./about.html">Über uns &amp; Marken</a></li>
+          <li><a href="./contact.html">Kontakt &amp; Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">Legends of Gisporbus</h1>
+        <p>
+          In diesem Sandbox-lastigen Fantasy-Spiel wird dir die Wahl gegeben zu entscheiden wer auch immer du sein willst. Ein Ritter in weißer schimmernder Rüstung, ein Kriegsherr auf dem Feldzug den gesamten Kontinent an dich zu reißen, oder doch ein "einfacher" Angler, welche Fische ans Land zieht, die ein ganzes Haus verschlingen könnten.
+          Die Wahl obliegt dir!
+        </p>
+        <p>Zielgruppe: Spielerinnen und Spieler ab 14 Jahren</p>
+        <p>Modell: Einmalkauf</p>
+        <a href="#shop" class="btn-primary">Jetzt kaufen (24,99 €)</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-title">
+      <h2 id="features-title">Kernfunktionen des Spiels</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Action-Kampfsystem</h3>
+          <p>
+            Durch die 8 verschiedenen Klassen gibt es auch 8 verschiedene Arten, wie man mit diesem Kampfsystem interagiert. 
+            Das Kampfsystem ist darauf aufgebaut den Spieler spüren zu lassen, dass die eigene Klasse sich einzigartig spielen lässt und genügend Interaktion mit den Gegner vorhanden ist, um diesen Aspekt des Spiels so lang wie möglich interessant zu halten.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Umfangreiches Berufssystem</h3>
+          <p>
+            Schmieden, Angeln, Verzaubern und weitere Berufe gibt es in den Landen von Gisporbus. Jedes Berufsfeld wurde weitestgehend ausgebaut, mit verschiedensten Spezifikationen und mehreren Questlines, damit du dich auf deine ganz eigene Art und Weise weiterentwickeln und mächtig fühlen kannst.
+            Sei es mächtige Artefakte zu erstellen, beinahe undurchdringbare Rüstungen zu schmieden, oder mächtige Tiefseeungeheuer zu angeln, zähmen und an deiner Seite kämpfen zu lassen.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Einzelkämpfer, oder doch lieber König</h3>
+          <p>
+            Du startest zwar alleine, hast jedoch die Entscheidung, deine eigene Party zu kreieren, eigene Armeen zu rekrutieren, oder ein ganzes Königreich zu kontrollieren. Je mehr Personen in deiner Obhut sind, desto mehr kommen die Real-Time-Strategy-Elemente des Spiels zum Vorschein.
+            Kontrolliere Armeen, baue Städte von Grund auf, und beschütze Handelsrouten vor bösen Mächten. Oder nicht. Auch hier obliegt die Wahl dir.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="shop" aria-labelledby="shop-title">
+      <h2 id="shop-title">Vollversion kaufen</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Legends of Gisporbus - PC Edition</h3>
+          <p class="price-tag">24,99 €</p>
+          <ul>
+            <li>Vollständiges Einzelspieler-Erlebnis (Windows)</li>
+            <li>Einmalzahlung</li>
+            <li>Alle künftigen Inhalts-Patches inklusive</li>
+          </ul>
+          <p>
+            Es gelten unsere <a href="./license.html">Lizenzbedingungen (EULA)</a>.
+          </p>
+          <button type="button" class="btn-primary" id="add-to-cart-btn">
+            In den Warenkorb
+          </button>
+        </article>
+
+        <article class="card" aria-labelledby="cart-title">
+          <h3 id="cart-title">Warenkorb und Checkout</h3>
+          <p id="cart-summary">Ihr Warenkorb ist derzeit leer.</p>
+          <button type="button" class="btn-secondary" id="clear-cart-btn">
+            Warenkorb leeren
+          </button>
+
+          <form id="checkout-form" hidden novalidate>
+            <div class="form-group">
+              <label for="checkout-name">Vollständiger Name</label>
+              <input type="text" id="checkout-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="checkout-email">E-Mail für Lizenzschlüssel</label>
+              <input type="email" id="checkout-email" name="email" autocomplete="email" required>
+            </div>
+            <button type="submit" class="btn-primary">Kostenpflichtig bestellen</button>
+          </form>
+
+          <div id="cart-status" class="status-msg" role="status" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Sebastian Skarics - Skarics Games</p>
+      <nav aria-label="Rechtliche Hinweise">
+        <ul class="footer-nav">
+          <li><a href="./license.html">Lizenz (EULA)</a></li>
+          <li><a href="./privacy.html">Datenschutz</a></li>
+          <li><a href="./accessibility.html">Barrierefreiheit</a></li>
+          <li><a href="./credits.html">Urheberrecht &amp; Quellen</a></li>
+          <li><a href="./contact.html">Kontakt &amp; Impressum</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="link-button" id="open-cookie-settings">
+        Cookie-Einstellungen
+      </button>
+    </div>
+  </footer>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
